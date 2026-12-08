@@ -1,0 +1,5 @@
+Doctor Management
+Add doctor details
+View doctor details
+Update doctor details
+Delete doctor details
