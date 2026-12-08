@@ -1,0 +1,5 @@
+Patient Management
+Add patient details
+View patient details
+Update patient details
+Delete patient details
